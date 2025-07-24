@@ -47,7 +47,7 @@ The project follows a systematic procedure to ensure robust development and depl
 
 Data Loading & Initial Inspection:
 
-The project initiates by loading the Dataset_final.csv file into a pandas DataFrame.
+The project initiates by loading the employee_details.csv file into a pandas DataFrame.
 An initial inspection is performed to understand the dataset's structure, data types, identify any missing values, and view basic descriptive statistics of the features.
 Data Preprocessing & Cleaning:
 
